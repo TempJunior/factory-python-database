@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+
+  # 1. Serviço PostgreSQL
+  postgres_db:
+    image: postgres:16-alpine # Versão estável e leve
+    container_name: postgres_db
+    restart: always
+    environment:
+      # Credenciais para a imagem Docker PostgreSQL
+      POSTGRES_USER: root
+      POSTGRES_PASSWORD: abc123
+      POSTGRES_DB: python
+    ports:
+      - "5432:5432" # Porta padrão do Postgres
+    volumes:
+      # Opcional: Persistência dos dados em um volume nomeado
+      - postgres_data:/var/lib/postgresql/data
+
+  # 2. Serviço MySQL
+  mysql_db:
+    image: mysql:8.0
+    container_name: mysql_db
+    restart: always
+    environment:
+      # Credenciais para a imagem Docker MySQL
+      MYSQL_ROOT_PASSWORD: abc123 # Senha do usuário 'root'
+      MYSQL_DATABASE: python      # Cria o banco de dados 'python'
+      MYSQL_USER: root            # Nome do usuário
+      # MYSQL_PASSWORD: abc123    # Não é necessário, pois estamos usando o usuário 'root'
+    ports:
+      - "3306:3306" # Porta padrão do MySQL
+    volumes:
+      # Opcional: Persistência dos dados em um volume nomeado
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  postgres_data:
+  mysql_data:

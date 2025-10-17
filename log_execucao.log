@@ -1,0 +1,13 @@
+17/10/2025 04:20:55 PM - INFO:Iniciando db service do programa main...
+17/10/2025 04:20:55 PM - INFO:Tentando pegar a conexão do DB_TYPE MySQL
+17/10/2025 04:20:55 PM - INFO:Database service started, trying to connect to database
+17/10/2025 04:20:55 PM - INFO:Trying connect a mysql database
+17/10/2025 04:20:55 PM - INFO:Criando tabela na classe database_service
+17/10/2025 04:20:55 PM - INFO:Query executada: 
+                       CREATE TABLE IF NOT EXISTS...
+17/10/2025 04:20:55 PM - INFO:Erro na execução da query: No results.  Previous SQL was not a query.
+17/10/2025 04:20:55 PM - INFO:Tabela criada com sucesso
+17/10/2025 04:20:55 PM - INFO:Query executada: INSERT INTO factory (name, idade) VALUES ('Alice',...
+17/10/2025 04:20:55 PM - INFO:Erro na execução da query: No results.  Previous SQL was not a query.
+17/10/2025 04:20:55 PM - INFO:Dados inseridos com sucesso
+17/10/2025 04:20:55 PM - INFO:ALL DONE - HAVE SUCCESSFULLY
